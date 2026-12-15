@@ -1,16 +1,42 @@
-# 映箱 Yingxiang
+<p align="center"><img src="electron/assets/icon.png" width="76" alt="映箱 · Yingxiang"></p>
 
-映箱（原 Weave）是一款用于视频创作的本地素材管理工具，提供素材库、自由画布、剪辑对照、项目备份与可选的共享图片库。
+<h1 align="center">映箱 · Yingxiang</h1>
 
-## 下载
+<p align="center">整理拍摄素材，摊开参考图，对比剪辑版本。</p>
 
-Windows 使用者请从 [Releases](https://github.com/soberbw-hash/Yingxiang/releases) 下载最新的 `Weave-Windows-v*.zip`，解压后双击 `映箱\映箱` 启动（程序本体在 `映箱\程序\` 里）。如果打不开，改试同目录的 `映箱-公司`，它关掉了几个容易被企业安全软件拦截的开关，具体见 [使用说明](使用说明.txt)。这是便携版，不需要安装器；公司设备的执行和联网限制仍以 IT 策略为准。
+<p align="center"><a href="https://github.com/soberbw-hash/Yingxiang/releases/latest">下载映箱</a>　·　<a href="使用说明.txt">使用说明</a>　·　<a href="docs/BROWSER-EDITION.md">浏览器版</a></p>
 
-浏览器版可从同一 Release 下载 `Weave-Browser.zip`。它使用当前浏览器本地存储，不具备桌面版的后台文件夹观察等能力。浏览器版不会与桌面版自动同步项目数据。
+## 选哪个版本？
 
-## 自动更新
+- **Windows 桌面版** · `Weave-Windows-v*.zip`。可在后台观察文件夹，数据存到你选的本地目录。
+- **浏览器版** · `Weave-Browser-v*.zip`。适合临时试用。不在后台观察文件夹，数据只存在当前浏览器。
 
-Windows 便携版启动时检查公开 Release。发现新版后自动下载 ZIP 并校验 SHA-256；之后请关闭软件，将 ZIP 内的 `映箱` 程序目录替换到原程序位置，再重新启动。项目数据保存在独立项目目录，不要覆盖项目目录。更新不请求管理员权限，也不会绕过公司安全策略。
+映箱原名 **Weave**，下载文件还沿用旧名。`*` 代表版本号。两种版本**不会自动同步**项目。
+
+## 从一组镜头开始
+
+1. Windows 版解压后，双击 `映箱\映箱`，不需要安装。浏览器版按[对应说明](docs/BROWSER-EDITION.md)启动。
+2. 先建一个本地项目，用素材库整理这一组镜头。找构图时把参考图铺到自由画布，剪辑时用对照功能比较画面。
+3. 要交接或换电脑，先做项目备份，把备份放在另一处。多人收集参考图，可以按需使用共享图片库。
+
+## 从导入素材到逐张检查
+
+下图实拍浏览器版；使用专为教程制作的演示素材。
+
+**在网格里整理一组镜头**
+
+![映箱素材库中有九份演示素材，顶部可筛选类型和查看备份入口](docs/readme/asset-library.jpg)
+
+**双击查看大图，补上标签或状态**
+
+![映箱的单张素材预览，右侧可编辑名称、提示词、标签和状态](docs/readme/asset-inspector.jpg)
+
+## 更新时别覆盖项目
+
+Windows 版启动时检查更新，下载新版 ZIP 并校验 SHA-256。关闭程序后，替换原位置的 **程序目录** 再启动。项目文件夹单独存放，不要拿程序包覆盖它。公司设备请遵守 IT 策略。
+
+<details>
+<summary>从源码构建和验收</summary>
 
 ## 从源码构建
 
@@ -25,9 +51,7 @@ pnpm package:desktop -- --zip
 
 打包脚本使用当前安装的 Windows Electron 运行时，在 `release/` 中生成便携目录和 ZIP。完整构建/验收说明见 [使用说明](使用说明.txt) 与 [浏览器版说明](docs/BROWSER-EDITION.md)。
 
-## 项目数据
-
-项目默认保存在用户选择的本地项目文件夹，更新程序文件不会修改这些文件夹。建议定期使用应用中的项目备份功能，并将备份保存在独立位置。
+</details>
 
 ## 许可
 
