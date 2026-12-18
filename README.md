@@ -4,7 +4,7 @@
 
 **把一堆拍摄素材，整理成剪辑师能接着做的文稿。** 先在网格挑片，把构图参考铺到画布，再将原片和备选版本放到对应台词旁边。交接时，对方不用安装映箱，也能按顺序看文稿、批注和素材。
 
-**[下载映箱](https://github.com/soberbw-hash/Yingxiang/releases/latest)** · [浏览器版说明](docs/BROWSER-EDITION.md) · [剪辑对照指南](docs/EDITING-REFERENCE.md)
+**[下载映箱](https://github.com/soberbw/Yingxiang/releases/latest)** · [浏览器版说明](docs/BROWSER-EDITION.md) · [剪辑对照指南](docs/EDITING-REFERENCE.md)
 
 ![映箱素材库：九份演示素材按网格排开，顶部可筛选类型、切换视图和导出备份](docs/readme/asset-library.jpg)
 

@@ -3,7 +3,7 @@ const fs = require("node:fs/promises");
 const path = require("node:path");
 const { randomUUID } = require("node:crypto");
 
-const OWNER = "soberbw-hash";
+const OWNER = "soberbw";
 const REPOSITORY = "Yingxiang";
 const MAX_ARCHIVE_BYTES = 512 * 1024 * 1024;
 

@@ -1,4 +1,4 @@
-const API = "https://api.github.com/repos/soberbw-hash/Yingxiang/releases/latest";
+const API = "https://api.github.com/repos/soberbw/Yingxiang/releases/latest";
 const MAX_BYTES = 512 * 1024 * 1024;
 
 function versionParts(value) {
@@ -25,7 +25,7 @@ export async function checkBrowserUpdate(currentVersion, fetchImpl = fetch) {
     throw new Error("浏览器更新包尚未发布或缺少完整的校验信息");
   let url;
   try { url = new URL(asset.browser_download_url); } catch { throw new Error("更新包地址无效"); }
-  if (url.protocol !== "https:" || url.host !== "github.com" || url.pathname !== `/soberbw-hash/Yingxiang/releases/download/v${version}/${name}` || url.search || url.hash)
+  if (url.protocol !== "https:" || url.host !== "github.com" || url.pathname !== `/soberbw/Yingxiang/releases/download/v${version}/${name}` || url.search || url.hash)
     throw new Error("更新包地址不是官方发布地址");
   return { available: true, version, url: url.href, size: asset.size };
 }

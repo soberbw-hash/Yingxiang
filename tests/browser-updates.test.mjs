@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { checkBrowserUpdate } from "../src/services/browserUpdates.mjs";
 
-const release = () => ({ tag_name: "v0.4.0", assets: [{ name: "Weave-Browser-v0.4.0.zip", size: 100, digest: `sha256:${"a".repeat(64)}`, browser_download_url: "https://github.com/soberbw-hash/Yingxiang/releases/download/v0.4.0/Weave-Browser-v0.4.0.zip" }] });
+const release = () => ({ tag_name: "v0.4.0", assets: [{ name: "Weave-Browser-v0.4.0.zip", size: 100, digest: `sha256:${"a".repeat(64)}`, browser_download_url: "https://github.com/soberbw/Yingxiang/releases/download/v0.4.0/Weave-Browser-v0.4.0.zip" }] });
 const response = value => async () => ({ ok: true, json: async () => value });
 
 test("finds an official newer browser release and does not offer older releases", async () => {
